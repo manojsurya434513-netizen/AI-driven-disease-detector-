@@ -1,0 +1,7 @@
+{
+  "name": "Copy of AI Symptom Analyzer & Specialist Finder",
+  "description": "An AI-powered tool to analyze symptoms, suggest potential conditions, and help you find relevant medical specialists near your location. This tool is for informational purposes only and does not provide medical advice.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
